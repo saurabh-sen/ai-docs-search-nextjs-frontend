@@ -10,7 +10,7 @@ export default function ComingSoon() {
         </div>
         
         <p className="text-xl text-gray-600 dark:text-gray-300 mb-8 leading-relaxed">
-          We're working really hard on this. Something amazing is brewing behind the scenes.
+          We&apos;re working really hard on this. Something amazing is brewing behind the scenes.
         </p>
         
         <div className="flex justify-center items-center space-x-2 text-gray-500 dark:text-gray-400">
